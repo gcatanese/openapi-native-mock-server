@@ -28,7 +28,7 @@ jobs:
     - name: Docker logs
       run: docker logs --tail 100 openapi-native-mock-server
     - name: Ping mock server URLs
-      uses: jtalk/url-health-check-action@v4
+      uses: jtalk/url-health-check-action@v5
       with:
         url: http://localhost:8080/index|http://localhost:8080/openapi
     - name: Set up QEMU
